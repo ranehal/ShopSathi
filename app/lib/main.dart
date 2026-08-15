@@ -15,7 +15,26 @@ class ShopSathiApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1B5E20)),
         textTheme: GoogleFonts.interTextTheme(),
       ),
-      home: const Scaffold(body: Center(child: Text('ShopSathi'))),
+      home: const HomeScreen(),
+    );
+  }
+}
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('ShopSathi'),
+        actions: [
+          IconButton(icon: const Icon(Icons.search), onPressed: () {}),
+        ],
+      ),
+      body: const Center(
+        child: Text('Discounts are loud. History is honest.'),
+      ),
     );
   }
 }
