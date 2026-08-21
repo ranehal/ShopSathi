@@ -1,3 +1,3 @@
-# shopsathi
+# ShopSathi Mobile App
 
-Grocery Price Intelligence & Market Transparency Engine for Bangladesh.
+Flutter frontend application for ShopSathi grocery intelligence engine.
