@@ -3,6 +3,22 @@
 > **Grocery Price Intelligence, Historical Transparency & AI Forecasting Engine for Bangladesh**  
 > *"Discounts are loud. History is honest."*
 
+<p align="center">
+  <a href=".github/media/shopsathi-trailer.mp4">
+    <img src=".github/media/shopsathi-trailer-preview.gif" alt="ShopSathi 30-second launch trailer. It plays here without sound; click it for the version with sound." width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  ▶ <a href=".github/media/shopsathi-trailer.mp4"><b>Watch the 30-second trailer with sound</b></a>
+  &nbsp;·&nbsp;
+  <a href=".github/media/shopsathi-trailer-vertical.mp4">Vertical cut for Reels and Shorts</a>
+</p>
+
+<p align="center">
+  <sub>The promotion banners in the opening are the stores' own, taken from their homepages on 22 Dec 2026. The prices and the product page are ShopSathi's real data.</sub>
+</p>
+
 [![Flutter](https://img.shields.io/badge/Flutter-3.24+-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.5+-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
 [![DuckDB](https://img.shields.io/badge/DuckDB-Vectorized%20Parquet%20OLAP-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)](https://duckdb.org)
